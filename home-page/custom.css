@@ -1,0 +1,490 @@
+body{
+  font-family: "Now Regular";
+  margin:0;
+  padding: 0;
+  background: #ffffff;
+}
+@font-face {
+  font-family: "Now Regular"; /* This is the name you will use in font-family */
+  src: url("../fonts/Now-Regular (1).woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Top Navbar */
+.topbar {
+  background-color: rgba(178, 90, 179, 0.9); 
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  padding-right: 1rem;
+  padding-left: 1rem;
+  padding-bottom: 1rem;
+  color: #fff;
+  position: relative;
+  z-index: 1031; /* higher than navbar if needed */
+  font-weight: 500;
+  height: 40px;
+}
+
+.topbar-link {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.topbar-link:hover {
+  color: #ff6ac1;
+  text-decoration: underline;
+}
+
+.social-icons i {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+.social-icons i:hover {
+  color: #ff6ac1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Main Navbar Styling */
+.main-navbar{
+  background: linear-gradient(to right, rgba(106, 5, 114, 0.5), rgba(43, 15, 76, 0.5));
+  padding: 1rem 1.5rem;
+  transition: background 0.3s ease;
+  z-index: 1030;
+ 
+}
+
+.main-navbar .navbar-brand {
+  font-size: 1.3rem;
+  color: #fff !important;
+
+}
+
+.main-navbar .nav-link {
+  color: #fff !important;
+ 
+  position: relative;
+  padding: 0.5rem 1rem;
+  transition: color 0.3s ease-in-out;
+  font-family: "Now Regular";
+}
+
+.main-navbar .nav-link:hover {
+  color: #ff6ac1 !important;
+}
+
+.main-navbar .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #ff6ac1;
+  opacity: 0;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.main-navbar .nav-link:hover::after {
+  opacity: 1;
+  transform: scaleX(1);
+}
+
+
+.main-navbar .btn-outline-light {
+  border-color: #ff6ac1;
+  color: #ff6ac1;
+}
+
+.main-navbar .btn-outline-light:hover {
+  background-color: #ff6ac1;
+  color: #fff;
+}
+
+/* Navbar toggler */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba%28255,255,255,1%29' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.hero-content{
+display: flex;
+justify-content: center;
+flex-direction: column;
+margin-top: -100px;
+
+}
+
+
+
+
+
+
+
+
+/* Hero Text Styling */
+.hero-heading {
+  font-size: clamp(2.5rem, 8vw, 110px);
+  font-family: "Rockville Solid";
+  font-weight: 100;
+  color: #fff;
+  margin-bottom: 20px;
+  animation: fadeInDown 1s ease-out;
+}
+@font-face {
+  font-family: "Rockville Solid"; /* This is the name you will use in font-family */
+  src: url("../fonts/Rockville Solid.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+
+.single {
+  font-family: "Now Regular", sans-serif;
+  font-size: 28px;
+  color: #f8f9fa;
+}
+
+
+
+.hero-subtext {
+  font-family: "Now Regular", sans-serif;
+  font-size: 1.25rem;
+  color: #f8f9fa;
+  margin-top: 28px;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+  animation: fadeInUp 1.5s ease-out;
+  -webkit-animation: fadeInUp 1.5s ease-out;
+  font-weight: lighter;
+}
+.head-play-btn {
+  font-size: 26px;
+  color: #5c00ce;
+  height: 110px;
+  width: 110px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  display: inline-block;
+  line-height: 90px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  transition: 0.3s;
+  margin-top: 20px;
+}
+
+/* Icon position */
+.head-play-btn i {
+  position: relative;
+  font-size: 55px;
+  color: #5c00ce;
+  top: 26px;
+  left: 4px;
+}
+
+/* Inner white circle */
+.head-play-btn::after {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  height: 70px;
+  width: 70px;
+  background: #ffffff;
+  border-radius: 50%;
+  content: "";
+  z-index: -1;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.container{
+margin-bottom: 30px;
+}
+
+.track-card {
+  background-color: #fff;
+  border-radius: 8px;
+  transition: transform 0.3s ease;  
+}
+
+.track-card h2{
+font-size: 13px;
+}
+
+.track-card:hover {
+  transform: translateY(-5px);
+}
+
+.track-cover {
+  position: relative;
+}
+
+.img-fluid{
+width: 170px;
+}
+
+.play-btn {
+  background: rgba(0, 0, 0, 0.4);
+  border: none;
+  border-radius: 50%;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.play-btn:hover {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.text-muted{
+font-size: 12px;
+}
+
+
+
+
+
+
+
+
+
+.services__left {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.service__item {
+  background: #5c00ce;
+  color: #fff;
+  height: 322px;
+  padding: 50px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  transition: background 0.3s ease;
+  
+  
+}
+
+.service__item.deep-bg {
+  background: #3d0099;
+}
+
+.service__item h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.service__item p {
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .service__item {
+    padding: 30px 20px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.music-searches {
+  background: linear-gradient(to bottom right, #7f19fd, #000000);
+  color: white;
+  padding: 50px 0;
+  text-align: center;
+
+ 
+}
+
+.music-searches h2 {
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.music-searches .row .col {
+  padding: 5px 10px;
+  font-size: 16px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.youtube-spad {
+  padding: 80px 0;
+  margin-bottom: -130px;
+}
+
+.section-title h2 {
+  font-size: 42px;
+  font-weight: 900;
+  text-transform: uppercase;
+  font-family: "Rajdhani", sans-serif;
+  color: #000000;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+
+.youtube-card {
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+  height: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+
+}
+
+.youtube-card:hover {
+  transform: scale(1.03);
+}
+
+.play-btn {
+  display: inline-block;
+  z-index: 2;
+}
+
+.youtube__item__text h4 {
+  margin-top: 16px;
+  font-size: 1rem;
+}
+
+  .topbar {
+    display: flex;
+  }
+
+  @media screen and (max-width: 450px) {
+    .topbar {
+      display: none !important; /* Use !important if something is overriding it */
+    }
+  }
+
+
+
+
+
+
+
+
+
+
+
+/* 
+
+.footer-purple {
+  background-size: cover;
+  
+  background-repeat: no-repeat;
+  color: #fff;
+  padding: 60px 0 30px;
+  
+}
+
+.footer_newsletter input {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 4px;
+  width: 70%;
+}
+
+.footer_newsletter button {
+  border: none;
+  background-color: #5c00ce;
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+.footer_social_links i {
+  color: white;
+  transition: color 0.3s;
+}
+
+.footer_social_links i:hover {
+  color: #ccc;
+} */

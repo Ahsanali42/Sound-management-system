@@ -1,0 +1,2045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Music</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+<link rel="stylesheet"
+href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+
+
+  
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap+Script:wght@400..700" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css">
+
+  <script src="https://unpkg.com/wavesurfer.js@7"></script>
+  
+<!-- HEAD -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="music.css">
+  
+</head>
+<body>
+
+  <div class="section">
+<!-- Main Navbar -->
+<nav class="navbar navbar-expand-lg main-navbar">
+  <div class="container-fluid px-4">
+    <a class="navbar-brand text-white fw-bold" href="#">
+      <img src="music-pics/logo.png" alt="main-navbar" height="50" class="me-2">
+    </a>
+
+    <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#main-navbar"aria-controls="main-navbar" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+ <div class="collapse navbar-collapse justify-content-center" id="main-navbar">
+        <ul class="navbar-nav gap-3">
+          
+          <li class="nav-item"><a class="nav-link" href="home-page/home.html">Home</a></li>
+          <!-- Mobile Only Free Music -->
+          <li class="nav-item d-lg-none">
+            <a class="nav-link" href="../free-music.html">Free Music</a></li>
+          <li class="nav-item"><a class="nav-link" href="../cool-music.html">Browse Music</a></li>
+          <li class="nav-item"><a class="nav-link" href="../browse-music/">Artist</a></li>
+          <li class="nav-item"><a class="nav-link" href="../">Blog</a></li>
+          <li class="nav-item"><a class="nav-link" href="../">Contact Us</a></li>
+          <li class="nav-item d-lg-none"><a class="nav-link" href="">Create New Account?</a></li>
+        
+
+        </ul>
+      </div>
+  
+      <div class="d-none d-lg-block">
+        <a href="../browse-music/free-music.html" class="btn btn-outline-light rounded-pill px-4">Free Music</a>
+      </div>
+    </div>
+</nav>
+
+  
+  
+<div class="page-wrapper">
+
+<aside class="sidebar">
+  <ul class="list-group">
+
+    <!-- Genre -->
+    <li class="list-group-item dropdown">
+      <a class="dropdown-toggle d-flex align-items-center justify-content-between" href="#" data-bs-toggle="dropdown">
+        <span><i class='bx bx-music me-2'></i> Genre</span>
+      </a>
+      <ul class="dropdown-menu dropdown-menu-end w-100">
+           <li><a class="dropdown-item text-black text-decoration-none" href="cool-music.html">Cool</a></li>
+           <li><a class="dropdown-item text-black text-decoration-none" href="/royalty-free-music/cinematic">Cinematic</a></li>
+           <li><a class="dropdown-item text-black text-decoration-none" href="/royalty-free-music/positive">Positive</a></li>
+           <li><a class="dropdown-item text-black text-decoration-none" href="/royalty-free-music/calm">Calm</a></li>
+           <li><a class="dropdown-item text-black text-decoration-none" href="/royalty-free-music/energizing">Energizing</a></li>
+           <li><a class="dropdown-item text-black text-decoration-none" href="/royalty-free-music/action">Action</a></li>
+           <li><a class="dropdown-item text-black text-decoration-none" href="/royalty-free-music/rock">Rock</a></li>
+           <li><a class="dropdown-item text-black text-decoration-none" href="/royalty-free-music/jazz">Jazz</a></li>
+      </ul>
+    </li>
+
+    <!-- Mood -->
+    <li class="list-group-item dropdown">
+      <a class="dropdown-toggle d-flex align-items-center justify-content-between" href="#" data-bs-toggle="dropdown">
+        <span><i class='bx bx-happy me-2'></i> Mood</span>
+      </a>
+      <ul class="dropdown-menu dropdown-menu-end w-100">
+        <li><a class="dropdown-item" href="#">Happy</a></li>
+        <li><a class="dropdown-item" href="#">Sad</a></li>
+        <li><a class="dropdown-item" href="#">Energetic</a></li>
+      </ul>
+    </li>
+
+    <!-- Theme -->
+    <li class="list-group-item dropdown">
+      <a class="dropdown-toggle d-flex align-items-center justify-content-between" href="#" data-bs-toggle="dropdown">
+        <span><i class='bx bx-brush me-2'></i> Theme</span>
+      </a>
+      <ul class="dropdown-menu dropdown-menu-end w-100">
+        <li><a class="dropdown-item" href="#">Corporate</a></li>
+        <li><a class="dropdown-item" href="#">Wedding</a></li>
+      </ul>
+    </li>
+
+    <!-- Instrument -->
+    <li class="list-group-item dropdown">
+      <a class="dropdown-toggle d-flex align-items-center justify-content-between" href="#" data-bs-toggle="dropdown">
+        <span><i class='bx bx-guitar-amp me-2'></i> Instrument</span>
+      </a>
+      <ul class="dropdown-menu dropdown-menu-end w-100">
+        <li><a class="dropdown-item" href="#">Guitar</a></li>
+        <li><a class="dropdown-item" href="#">Piano</a></li>
+      </ul>
+    </li>
+
+    <!-- Energy Level -->
+    <li class="list-group-item dropdown">
+      <a class="dropdown-toggle d-flex align-items-center justify-content-between" href="#" data-bs-toggle="dropdown">
+        <span><i class='bx bx-bar-chart me-2'></i> Energy Level</span>
+      </a>
+      <ul class="dropdown-menu dropdown-menu-end w-100">
+        <li><a class="dropdown-item" href="#">Low</a></li>
+        <li><a class="dropdown-item" href="#">Medium</a></li>
+        <li><a class="dropdown-item" href="#">High</a></li>
+      </ul>
+    </li>
+
+    <!-- Duration -->
+    <li class="list-group-item dropdown">
+      <a class="dropdown-toggle d-flex align-items-center justify-content-between" href="#" data-bs-toggle="dropdown">
+        <span><i class='bx bx-time me-2'></i> Duration</span>
+      </a>
+      <ul class="dropdown-menu dropdown-menu-end w-100">
+        <li><a class="dropdown-item" href="#">0–1 min</a></li>
+        <li><a class="dropdown-item" href="#">1–3 min</a></li>
+        <li><a class="dropdown-item" href="#">3+ min</a></li>
+      </ul>
+    </li>
+
+    <!-- Free Music Only -->
+    <li class="list-group-item">
+      <i class='bx bx-music-note me-2'></i> Free Music Only
+    </li>
+
+  </ul>
+</aside>
+
+    
+      
+      <main class="main-content">
+
+      <div class="is-hidden-touch popular-search-desktop" style="background-image: url('music-pics/pink-afro-girl-desktop@2x.jpg');">
+   <div class="d-flex justify-content-between align-items-start p-4 rounded" style=" gap: 400px; color: whitesmoke;">
+
+
+    <div class="free-text" style="margin-left: -100px;">
+    <h2 class="fw-bold mb-2" style="color: #49086e; margin-left: -70px;">
+      Free Music for Videos
+    </h2>
+
+    <p class="mb-3">
+      Download our copyright free music for use in your videos:<br>
+      YouTube, Twitch, Facebook, Instagram, TikTok,...<br>
+      You just have to give us attribution
+    </p>
+    </div>
+
+    <ul class="list-unstyled fs-5"  style="margin-top: 10px;" >
+      <li class="mb-1">✔ No copyright claim</li>
+      <li class="mb-1">✔ Free to use with Attribution</li>
+      <li>✔ Safe for YouTube</li>
+    </ul>
+       
+        </div>
+      <div class="divider" style=" width:1300px;"></div>
+        <div class="popular-tag-container">
+          <div class="popular-tag">
+            <a href="cool-music.html">Cool</a>
+            <a href="/royalty-free-music/cinematic">Cinematic</a>
+            <a href="/royalty-free-music/positive">Positive</a>
+            <a href="/royalty-free-music/calm">Calm</a>
+            <a href="/royalty-free-music/energizing">Energizing</a>
+            <a href="/royalty-free-music/action">Action</a>
+            <a href="/royalty-free-music/happy">Happy</a>
+            <a href="/royalty-free-music/corporate">Corporate</a>
+            <a href="/royalty-free-music/electronic">Electronic</a>
+            <a href="/royalty-free-music/rock">Rock</a>
+            <a href="/royalty-free-music/ambient">Ambient</a>
+            <a href="/royalty-free-music/folk">Folk</a>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+
+
+
+
+      <div class="breadcrumb mb-4 px-5 has-text-black has-text-weight-bold is-italic fs-5 gap-2">
+          <strong> <a href="/royalty-free-music" class="me-1 text-dark text-decoration-none">Royalty Free Music </a></strong> 
+          <span class="me-1"><strong> > </strong></span>
+          <span class="me-1"><strong> Free Music</strong></span>
+      </div>
+
+
+
+<!--Waveform-1-->
+
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3">
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/elliot-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+         <div class="play-button-container" data-wave-id="waveform-1">
+          <i class="bi bi-play-circle"></i>
+        </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Bass Buzzer</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Elliot</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2">
+  <div class="waveform" id="waveform-1" data-src="audio/Jomon Grove - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+
+
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Cool Rock Fuzz Royalty Free music track by Elliot featuring fuzzy bass, guitars, synths an...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-2-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/neptune-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-2">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Spotlight</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Neptune</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-2" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Cool & Chill Royalty Free Music by Neptune featuring synths, bass and drums. Great mus...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-3-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3">
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/marcus-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-3">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Moving Way Up</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Marcus P.</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-3" data-src="audio/Ghibli Station - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Chill Music for videos by Neptune. Great for vlogs, advertising, education and Fashion. Th...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-4-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3">
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/neptune-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-4">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Sunwave</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Neptune</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-4" data-src="audio/Ghibli Station - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Funky Dance Royalty Free Music by Marcus also featuring funky guitars, bass and a retro be...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-5-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3">
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/moodyfinn-keepitgoing-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-5">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Stylish Car</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Moody Finn</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-5" data-src="audio/Ghibli Station - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Cool Guitar Royalty free music by Moody Finn. This track features electric guitars, synth ...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-6-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/marcus-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-6">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Back To the Future</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Marcus P.</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-6" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Synth Energetic Royalty-Free Music Track by Marcus also featuring funky guitars, bass and ...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-7-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/cw-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-7">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Room Service
+</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">C.W.</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-7" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">A groovy and chilled hiphop Royalty Free Music by C.W. featuring samples, vocals, drumbox,...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-8-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/danphillipson-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-8">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">This Is Your Time</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Dan Phillipson</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-8" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Cool and catchy royalty free music track from Dan Phillipson. This composition mixes a gro...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-9-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/vicsage-thousand-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-9">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">No Hook</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Vic Sage</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-9" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Cool and catchy royalty free music track from Dan Phillipson. This composition mixes a gro...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-10-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/soultide-advocad-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-10">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Kraft</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Soul Tide</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-10" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Positive Chill Royalty Free Music by Soul Tide featuring guitars, bass and drums. Perfect ..</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-11-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/marcus-warmmemory-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-11">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Smooth Moves</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Marcus P.</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-11" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Positive Chill Royalty Free Music by Soul Tide featuring guitars, bass and drums. Perfect ..</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-12-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/soyb-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-12">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Night & Day</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Marcus P.</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-12" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Positive Chill Royalty Free Music by Soul Tide featuring guitars, bass and drums. Perfect ..</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-13-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/hipper-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-13">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Wild Blood</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Hipper</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-13" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Blues Rock Logo Royalty Free Music by Hipper featuring electric guitars, vocals, bass and ...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-14-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/vital-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-14">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Easy</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Vital</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-14" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">"Easy" is a modern Hip Hop composition from Vital. This track has a "feel g...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-15-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/stereochipz-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-15">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Feeling Good</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Stereo Chipz</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-15" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Cool Upbeat Chillhop Royalty Free Music by StereoChipz featuring Hip Hop beat, jazzy funky...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-16-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/indiebox-unstoppable-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-16">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">In Trend</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Indie Box</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-16" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Funk Comedy Royalty Free Music by Indie Box featuring funky guitars, brass, bass and drums...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-17-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/melatone-thesunday-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-17">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Fever</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Melatone</span>
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-17" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Brass Chillout Royalty Free Music by Melatone, featuring electric guitar, drums, bass, pia...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-18-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/neptune-emotionflow-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-18">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Fender City</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Neptune</span>     
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-18" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Uplifting Guitar Royalty Free Music by Neptune, featuring clean guitar, groovy bass and dr...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!--Waveform-19-->
+
+  <div class="grid-container result-container px-5 d-flex align-items-center gap-3" >
+    <!-- Track Thumbnail with Play Button -->
+    <div class="grid-item track-image">
+      <div class="image-container position-relative">
+        <div class="overlay-img">
+          <img src="music-pics/elliot-thumb.webp" alt="Track Thumbnail" class="img-fluid rounded">
+        </div>
+          <div class="play-button-container" data-wave-id="waveform-19">
+            <i class="bi bi-play-circle"></i>
+          </div>
+      </div>
+    </div>
+
+<div class="grid-item track-infos" style="margin-top: -10px;">
+  <!-- Track title and composer -->
+  <div class="track-name d-flex align-items-baseline">
+    <span class="fw-bold fs-6">Be Kind Please Rewind</span>
+    <span class="ms-3 d-none d-lg-inline composer text-muted">Marcus P.</span>     
+  </div>
+
+  <!-- Waveform container (should be on its own row) -->
+  <div class="canvas-container mt-2 ">
+  <div class="waveform" id="waveform-19" data-src="audio/Floating Lanterns - The Mini Vandals.mp3"></div>
+</div>
+</div>
+
+<div class="grid-item track-description" style="flex: 1; margin-top: 25px; margin-left: 100px; ">
+  <div class="is-flex is-align-items-center container-description is-hidden-mobile">
+  <span class="is-size-7 mr-3 description is-hidden-touch is-hidden-desktop-only is-hidden-widescreen-only">
+  <span style="font-size: 12px; color: gray;">Uplifting Guitar Royalty Free Music by Neptune, featuring clean guitar, groovy bass and dr...</span>
+  
+    </span>
+  </div>
+</div>
+
+<div class="grid-item track-icons d-flex align-items-center gap-3 mt-2">
+
+  <!-- Similar Icon -->
+  <div class="similar-icon is-hidden-mobile">
+    <span class="ease-tooltip">
+      <svg width="20" height="14" viewBox="0 0 20 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+        <circle cx="13.5" cy="6.5" r="5.75" stroke="#7a7a7a" stroke-width="1.5"/>
+      </svg>
+    </span>
+  </div>
+
+  <!-- Heart Icon -->
+  <div class="heart-icon is-hidden-tablet">
+    <div class="button favorite is-small d-flex align-items-center" data-product-id="808" data-is-favorite="0" data-song-index="0" data-is-logged="0">
+      <i class="bi bi-heart" style="font-size: 18px;"></i>
+    </div>
+  </div>
+
+
+<!-- Track Dots Dropdown -->
+<div class="grid-item track-dots">
+  <div class="dropdown-wrapper">
+    <!-- Trigger -->
+    <div class="dropdown-trigger">
+      <i class="bi bi-three-dots-vertical"></i>
+    </div>
+
+    <!-- Dropdown Menu -->
+    <div class="dropdown-menu">
+      <a class="dropdown-item" href="#">Download Link</a>
+      <a class="dropdown-item" href="#">More Info</a>
+      <div class="dropdown-divider"></div>
+      <a class="dropdown-item" href="#">Copy Link</a>
+    </div>
+  </div>
+</div>
+</div>
+</div>
+</main>
+</div>
+
+
+
+</div>
+
+
+
+
+
+
+<!--Footer-->
+
+<footer class=" text-center"  style="background:  rgba(26, 14, 129, 0.226);">
+  <!-- Grid container -->
+  <div class="container p-4 pb-0" >
+    <!-- Section: Social media -->
+    <section class="mb-4" >
+      <!-- Facebook -->
+      <a
+      data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #3b5998;"
+        href="#!"
+        role="button"
+        ><i class="bi bi-facebook"></i
+      ></a>
+
+      <!-- Twitter -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #55acee;"
+        href="#!"
+        role="button"
+        ><i class="bi bi-twitter"></i
+      ></a>
+
+      <!-- Google -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #dd4b39;"
+        href="#!"
+        role="button"
+        ><i class="bi bi-google"></i
+      ></a>
+
+      <!-- Instagram -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #ac2bac;"
+        href="#!"
+        role="button"
+        ><i class="bi bi-instagram"></i
+      ></a>
+
+      <!-- Linkedin -->
+      <a
+        data-mdb-ripple-init
+        class="btn text-white btn-floating m-1"
+        style="background-color: #0082ca;"
+        href="#!"
+        role="button"
+        ><i class="bi bi-linkedin"></i
+      ></a>
+      
+   
+    </section>
+    <!-- Section: Social media -->
+  </div>
+  <!-- Grid container -->
+
+  <!-- Copyright -->
+  <div class="text-center p-3" style="background-color: rgba(25, 14, 129, 0.507);">
+    © 2020 Copyright:
+    <a class="text-body" href="https://mdbootstrap.com/">MDBootstrap.com</a>
+  </div>
+  <!-- Copyright -->
+</footer>
+
+
+
+
+<!--Footer-->
+
+
+
+
+
+
+
+
+
+
+<script src="https://unpkg.com/wavesurfer.js"></script>
+<script src="java.js"></script>
+<!-- BODY END -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

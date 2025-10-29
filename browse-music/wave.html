@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Waveform Test</title>
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- WaveSurfer.js (correct lowercase URL) -->
+  <script src="https://unpkg.com/wavesurfer.js"></script>
+
+  <style>
+    .play-button-container {
+      font-size: 2rem;
+      cursor: pointer;
+    }
+    #waveform {
+      width: 100%;
+      min-width: 300px;
+      height: 100px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="track">
+  <div class="track-info">
+    <h3>Bass Buzzer</h3>
+    <div id="waveform"></div>
+    <span class="play-button-container"><i class="bi bi-play-circle"></i></span>
+  </div>
+</div>
+
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const wavesurfer = WaveSurfer.create({
+      container: '#waveform',
+      waveColor: 'violet',
+      progressColor: 'purple',
+      height: 80,
+      barWidth: 4,
+      responsive: true,
+      url: 'bass-buzzer.mp3' // Make sure this path is correct!
+    });
+
+    const playIcon = document.querySelector('.play-button-container i');
+    const playBtn = document.querySelector('.play-button-container');
+
+    playBtn.addEventListener('click', () => {
+      wavesurfer.playPause();
+      if (wavesurfer.isPlaying()) {
+        playIcon.classList.replace('bi-play-circle', 'bi-pause-circle');
+      } else {
+        playIcon.classList.replace('bi-pause-circle', 'bi-play-circle');
+      }
+    });
+
+    wavesurfer.on('finish', () => {
+      playIcon.classList.replace('bi-pause-circle', 'bi-play-circle');
+    });
+  });
+</script>
+
+</body>
+</html>
